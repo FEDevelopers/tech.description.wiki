@@ -537,7 +537,7 @@ fs.createReadStream(file)
   .pipe(crypto.createDecipher('aes192', 'a_secret')) 
   .pipe(zlib.createGunzip())  
   .pipe(reportProgress)  
-  .pipe(fs.createWriteStream(file.slice(0, -3))  
+  .pipe(fs.createWriteStream(file.slice(0, -3)))  
   .on('finish', () => console.log('Done'));
 ```
 
