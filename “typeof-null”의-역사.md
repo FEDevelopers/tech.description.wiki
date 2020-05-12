@@ -20,7 +20,7 @@
 2가지 값은 특별했다.
 
 
-- undefined (JSVAL_VOID)은 정수 −230였다. (정수 범위를 벗어난 숫자).
+- undefined (JSVAL_VOID)는 정수  −2<sup>30</sup>였다. (정수 범위를 벗어난 숫자).
 - null (JSVAL_NULL)은 기계어 코드 NULL 포인터였다. 혹은 객체 타입과 0인 참조였다.
 
 
